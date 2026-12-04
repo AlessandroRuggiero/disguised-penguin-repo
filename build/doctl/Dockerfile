@@ -1,4 +1,4 @@
-FROM digitalocean/doctl:2.11.0 AS doctl
+FROM digitalocean/doctl:2.12.2 AS doctl
 
 FROM debian:bookworm-slim
 
